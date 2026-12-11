@@ -1,0 +1,4 @@
+Dec*_Mocap/** filter=lfs diff=lfs merge=lfs -text
+Dec*_mocap/** filter=lfs diff=lfs merge=lfs -text
+Dec*_wheatstone/** filter=lfs diff=lfs merge=lfs -text
+Dec*_Wheatstone/** filter=lfs diff=lfs merge=lfs -text

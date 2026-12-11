@@ -1,0 +1,19 @@
+# MATLAB temporary files
+*.asv
+*.autosave
+*.m~
+*.mex*
+slprj/
+codegen/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# old data files
+unused data/
+
+# Python (if applicable)
+__pycache__/
+*.pyc
+.venv/
